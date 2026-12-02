@@ -1,0 +1,37 @@
+name: Social publisher
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only check the token and list what is due, publish nothing'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: social-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish due posts
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: node social/publish.mjs
+      - name: Save what was published
+        if: always()
+        run: |
+          git config user.name "social-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add social/posted.json
+          git diff --cached --quiet || (git commit -m "Record published posts" && git push)
