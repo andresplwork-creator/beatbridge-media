@@ -1,10 +1,10 @@
 {
-  "note": "Times are UTC. 19:00 UTC = 20:00 in Madrid (winter). A post is published only if approved is true.",
+  "note": "Times are UTC. 19:00 UTC = 20:00 in Madrid (winter). A post is published only if approved is true. Calendar: 2 to 31 December 2026.",
   "posts": [
     {
       "id": "ig-2026-12-d01",
       "platform": "instagram",
-      "at": "2026-12-03T19:00:00.000Z",
+      "at": "2026-12-02T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -19,7 +19,7 @@
     {
       "id": "ig-2026-12-d02",
       "platform": "instagram",
-      "at": "2026-12-04T19:00:00.000Z",
+      "at": "2026-12-03T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -30,7 +30,7 @@
     {
       "id": "ig-2026-12-d03",
       "platform": "instagram",
-      "at": "2026-12-05T19:00:00.000Z",
+      "at": "2026-12-04T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -45,7 +45,7 @@
     {
       "id": "ig-2026-12-d04",
       "platform": "instagram",
-      "at": "2026-12-06T19:00:00.000Z",
+      "at": "2026-12-05T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -57,7 +57,7 @@
     {
       "id": "ig-2026-12-d05",
       "platform": "instagram",
-      "at": "2026-12-07T19:00:00.000Z",
+      "at": "2026-12-06T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -72,7 +72,7 @@
     {
       "id": "ig-2026-12-d06",
       "platform": "instagram",
-      "at": "2026-12-08T19:00:00.000Z",
+      "at": "2026-12-07T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -83,7 +83,7 @@
     {
       "id": "ig-2026-12-d07",
       "platform": "instagram",
-      "at": "2026-12-09T19:00:00.000Z",
+      "at": "2026-12-08T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -98,7 +98,7 @@
     {
       "id": "ig-2026-12-d08",
       "platform": "instagram",
-      "at": "2026-12-10T19:00:00.000Z",
+      "at": "2026-12-09T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -110,7 +110,7 @@
     {
       "id": "ig-2026-12-d09",
       "platform": "instagram",
-      "at": "2026-12-11T19:00:00.000Z",
+      "at": "2026-12-10T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -125,7 +125,7 @@
     {
       "id": "ig-2026-12-d10",
       "platform": "instagram",
-      "at": "2026-12-12T19:00:00.000Z",
+      "at": "2026-12-11T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -136,7 +136,7 @@
     {
       "id": "ig-2026-12-d11",
       "platform": "instagram",
-      "at": "2026-12-13T19:00:00.000Z",
+      "at": "2026-12-12T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -151,7 +151,7 @@
     {
       "id": "ig-2026-12-d12",
       "platform": "instagram",
-      "at": "2026-12-14T19:00:00.000Z",
+      "at": "2026-12-13T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -163,7 +163,7 @@
     {
       "id": "ig-2026-12-d13",
       "platform": "instagram",
-      "at": "2026-12-15T19:00:00.000Z",
+      "at": "2026-12-14T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -178,7 +178,7 @@
     {
       "id": "ig-2026-12-d14",
       "platform": "instagram",
-      "at": "2026-12-16T19:00:00.000Z",
+      "at": "2026-12-15T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -189,7 +189,7 @@
     {
       "id": "ig-2026-12-d15",
       "platform": "instagram",
-      "at": "2026-12-17T19:00:00.000Z",
+      "at": "2026-12-16T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -204,7 +204,7 @@
     {
       "id": "ig-2026-12-d16",
       "platform": "instagram",
-      "at": "2026-12-18T19:00:00.000Z",
+      "at": "2026-12-17T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -216,7 +216,7 @@
     {
       "id": "ig-2026-12-d17",
       "platform": "instagram",
-      "at": "2026-12-19T19:00:00.000Z",
+      "at": "2026-12-18T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -231,7 +231,7 @@
     {
       "id": "ig-2026-12-d18",
       "platform": "instagram",
-      "at": "2026-12-20T19:00:00.000Z",
+      "at": "2026-12-19T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -242,7 +242,7 @@
     {
       "id": "ig-2026-12-d19",
       "platform": "instagram",
-      "at": "2026-12-21T19:00:00.000Z",
+      "at": "2026-12-20T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -257,7 +257,7 @@
     {
       "id": "ig-2026-12-d20",
       "platform": "instagram",
-      "at": "2026-12-22T19:00:00.000Z",
+      "at": "2026-12-21T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -269,7 +269,7 @@
     {
       "id": "ig-2026-12-d21",
       "platform": "instagram",
-      "at": "2026-12-23T19:00:00.000Z",
+      "at": "2026-12-22T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -284,7 +284,7 @@
     {
       "id": "ig-2026-12-d22",
       "platform": "instagram",
-      "at": "2026-12-24T19:00:00.000Z",
+      "at": "2026-12-23T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -295,7 +295,7 @@
     {
       "id": "ig-2026-12-d23",
       "platform": "instagram",
-      "at": "2026-12-25T19:00:00.000Z",
+      "at": "2026-12-24T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -310,7 +310,7 @@
     {
       "id": "ig-2026-12-d24",
       "platform": "instagram",
-      "at": "2026-12-26T19:00:00.000Z",
+      "at": "2026-12-25T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -322,7 +322,7 @@
     {
       "id": "ig-2026-12-d25",
       "platform": "instagram",
-      "at": "2026-12-27T19:00:00.000Z",
+      "at": "2026-12-26T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -337,7 +337,7 @@
     {
       "id": "ig-2026-12-d26",
       "platform": "instagram",
-      "at": "2026-12-28T19:00:00.000Z",
+      "at": "2026-12-27T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
@@ -348,7 +348,7 @@
     {
       "id": "ig-2026-12-d27",
       "platform": "instagram",
-      "at": "2026-12-29T19:00:00.000Z",
+      "at": "2026-12-28T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -363,7 +363,7 @@
     {
       "id": "ig-2026-12-d28",
       "platform": "instagram",
-      "at": "2026-12-30T19:00:00.000Z",
+      "at": "2026-12-29T19:00:00.000Z",
       "type": "reel",
       "approved": true,
       "media": [
@@ -375,7 +375,7 @@
     {
       "id": "ig-2026-12-d29",
       "platform": "instagram",
-      "at": "2026-12-31T19:00:00.000Z",
+      "at": "2026-12-30T19:00:00.000Z",
       "type": "carousel",
       "approved": true,
       "media": [
@@ -390,7 +390,7 @@
     {
       "id": "ig-2026-12-d30",
       "platform": "instagram",
-      "at": "2027-01-01T19:00:00.000Z",
+      "at": "2026-12-31T19:00:00.000Z",
       "type": "image",
       "approved": true,
       "media": [
